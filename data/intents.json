@@ -1,0 +1,28 @@
+{
+  "intents": [
+    {
+      "intent": "book_flight",
+      "examples": [
+        "Book a flight to Delhi",
+        "I want to fly to Mumbai",
+        "Get me a ticket to Bangalore"
+      ]
+    },
+    {
+      "intent": "weather_query",
+      "examples": [
+        "What is the weather today?",
+        "Is it raining in Hyderabad?",
+        "Tell me today's weather"
+      ]
+    },
+    {
+      "intent": "greeting",
+      "examples": [
+        "Hello",
+        "Hi",
+        "Good morning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "text": "Book a flight from Hyderabad to Delhi tomorrow",
+    "intent": "book_flight"
+  },
+  {
+    "text": "Hello",
+    "intent": "greeting"
+  },
+  {
+    "text": "What is the weather today?",
+    "intent": "weather_query"
+  },
+  {
+    "text": "I want to fly to Mumbai",
+    "intent": "book_flight"
+  },
+  {
+    "text": "Cancel my ticket",
+    "intent": "cancel_flight"
+  },
+  {
+    "text": "Show my bookings",
+    "intent": "view_booking"
+  }
+]
